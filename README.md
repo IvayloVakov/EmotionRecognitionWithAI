@@ -62,7 +62,3 @@ Open the local URL displayed in the terminal (typically `http://localhost:5173`)
 
 ---
 
-## Team Contributions
-- **I (IvayloVakov):** Project architecture, AI model loader & canvas coordinate scaling logic (`faceApiLoader.js`), live webcam scanner (`WebcamScanner.jsx`), root state coordinator (`App.jsx`), and technical documentation (`README.md`).
-- **N:** 7-emotion confidence breakdown dashboard (`EmotionDashboard.jsx`) and static photo analyzer (`PhotoAnalyzer.jsx`).
-- **P:** Responsive dark dashboard stylesheet (`index.css`) and session snapshot log with CSV export (`SessionHistory.jsx`).
