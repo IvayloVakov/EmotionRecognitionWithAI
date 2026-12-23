@@ -1,6 +1,4 @@
-// Displays saved detection snapshots with timestamps and CSV export
 export default function SessionHistory({ entries, onClear }) {
-  // Exports the logged detections into a downloadable CSV spreadsheet
   const handleExportCsv = () => {
     if (entries.length === 0) return;
 

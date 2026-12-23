@@ -18,7 +18,6 @@ body {
   margin: 0 auto;
 }
 
-/* ================= HEADER & MODE TABS ================= */
 .top-header {
   display: flex;
   justify-content: space-between;
@@ -70,7 +69,6 @@ body {
   border-color: #10b981;
 }
 
-/* ================= MAIN SPLIT DASHBOARD ================= */
 .dashboard-grid {
   display: grid;
   grid-template-columns: 1.45fr 1fr;
@@ -100,7 +98,6 @@ body {
   border-bottom: 1px solid #334155;
 }
 
-/* ================= MEDIA STAGE (VIDEO / PHOTO + OVERLAY) ================= */
 .media-stage {
   position: relative;
   width: 100%;
@@ -173,7 +170,6 @@ body {
   cursor: pointer;
 }
 
-/* ================= PHOTO UPLOAD DROPZONE ================= */
 .upload-box {
   border: 2px dashed #475569;
   border-radius: 5px;
@@ -189,7 +185,6 @@ body {
   border-color: #10b981;
 }
 
-/* ================= EMOTION CONFIDENCE BARS ================= */
 .dominant-banner {
   background: #0f172a;
   border-left: 4px solid #10b981;
@@ -242,7 +237,6 @@ body {
   transition: width 0.2s ease;
 }
 
-/* ================= SESSION HISTORY LOG ================= */
 .history-card {
   margin-top: 22px;
 }
